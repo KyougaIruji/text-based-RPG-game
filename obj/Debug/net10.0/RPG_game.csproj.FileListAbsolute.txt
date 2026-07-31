@@ -1,0 +1,14 @@
+D:\DATA IRJI'\Project\C#\RPG_game\obj\Debug\net10.0\RPG_game.GeneratedMSBuildEditorConfig.editorconfig
+D:\DATA IRJI'\Project\C#\RPG_game\obj\Debug\net10.0\RPG_game.AssemblyInfoInputs.cache
+D:\DATA IRJI'\Project\C#\RPG_game\obj\Debug\net10.0\RPG_game.AssemblyInfo.cs
+D:\DATA IRJI'\Project\C#\RPG_game\obj\Debug\net10.0\RPG_game.csproj.CoreCompileInputs.cache
+D:\DATA IRJI'\Project\C#\RPG_game\bin\Debug\net10.0\RPG_game.exe
+D:\DATA IRJI'\Project\C#\RPG_game\bin\Debug\net10.0\RPG_game.deps.json
+D:\DATA IRJI'\Project\C#\RPG_game\bin\Debug\net10.0\RPG_game.runtimeconfig.json
+D:\DATA IRJI'\Project\C#\RPG_game\bin\Debug\net10.0\RPG_game.dll
+D:\DATA IRJI'\Project\C#\RPG_game\bin\Debug\net10.0\RPG_game.pdb
+D:\DATA IRJI'\Project\C#\RPG_game\obj\Debug\net10.0\RPG_game.dll
+D:\DATA IRJI'\Project\C#\RPG_game\obj\Debug\net10.0\refint\RPG_game.dll
+D:\DATA IRJI'\Project\C#\RPG_game\obj\Debug\net10.0\RPG_game.pdb
+D:\DATA IRJI'\Project\C#\RPG_game\obj\Debug\net10.0\RPG_game.genruntimeconfig.cache
+D:\DATA IRJI'\Project\C#\RPG_game\obj\Debug\net10.0\ref\RPG_game.dll
